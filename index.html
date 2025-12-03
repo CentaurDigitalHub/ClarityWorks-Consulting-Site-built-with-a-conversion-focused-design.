@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ClarityWorks Consulting – Simplify Your Business Workflows</title>
+    <meta name="description"
+        content="ClarityWorks helps small businesses streamline operations and integrate digital tools for growth.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="sticky-header">
+        <div class="container">
+            <a href="#home" class="logo">ClarityWorks Consulting</a>
+
+            <!-- Hamburger Toggle -->
+            <button id="menuToggle">☰</button>
+
+            <!-- Navigation Links -->
+            <nav id="navMenu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#process">Process</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+                <a href="#contact" class="header-cta compact" id="headerLetsTalk" aria-label="Open contact form">
+                    <span class="cta-label">Let’s Talk</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home"
+            style="height: 100vh; background: url('Images/ClarityWorks Hero.webp') center center / cover no-repeat; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; padding: 80px; position: relative;">
+            <div
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4); z-index: 1;">
+            </div>
+            <div style="position: relative; z-index: 2;">
+                <h1 style="font-weight: 600; font-size: 40px;">Clarity in your
+                    workflows, growth in your results.</h1>
+                <p style="font-size: 20px; max-width: 600px; margin-top: 20px;">We help
+                    small businesses simplify operations, integrate digital tools, and focus on what matters most.</p>
+                <button id="heroCTA" onclick="location.href='#contact'">Book
+                    a Consultation</button>
+            </div>
+        </section>
+        <section id="about" style="padding: 80px; background-color: #f9f9f9;">
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="Images/About.webp" alt="ClarityWorks Consulting - About Us"
+                        style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);">
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="font-size: 32px; color: #333333;">About ClarityWorks</h2>
+                    <p
+                        style="font-family: 'Merriweather', serif; font-size: 18px; color: #333333; margin-top: 20px; line-height: 1.6;">
+                        ClarityWorks Consulting helps small businesses streamline operations, adopt digital tools, and
+                        build scalable systems. We specialize in simplifying workflows, improving team alignment, and
+                        unlocking growth through strategic process design.
+                    </p>
+                    <blockquote
+                        style="font-family: 'Merriweather', serif; font-style: italic; font-size: 20px; color: #333333; margin-top: 30px; border-left: 4px solid #008080; padding-left: 20px;">
+                        “When your operations are clear, your business can move with confidence.”
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+        <section id="services" style="padding: 80px; background-color: #F5F4F0;">
+            <h2 style="font-size: 32px; color: #333333; text-align: center; margin-bottom: 60px;">
+                Signature Services</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: center;">
+
+                <div class="signature-card workflow">
+                    <div class="card-icon-wrapper">
+                        <img src="Images/workflow design.webp" class="card-icon" alt="Workflow Design icon"
+                            data-format="vector" />
+                    </div>
+                    <h3 class="card-title">Workflow Design</h3>
+                    <p class="card-description">
+                        We map and optimize your internal processes to reduce friction, improve clarity, and support
+                        scalable growth.
+                    </p>
+                </div>
+
+
+                <div class="signature-card digital">
+                    <div class="card-icon-wrapper">
+                        <img src="Images/Digital Integration.webp" class="card-icon" alt="Digital Integration icon"
+                            data-format="vector" />
+                    </div>
+                    <h3 class="card-title">Digital Integration</h3>
+                    <p class="card-description">
+                        We help you adopt the right digital tools and connect them seamlessly into your operations for
+                        efficiency and insight.
+                    </p>
+                </div>
+
+
+                <div class="signature-card growth">
+                    <div class="card-icon-wrapper">
+                        <img src="Images/Growth .webp" class="card-icon" alt="Growth Systems icon"
+                            data-format="vector" />
+                    </div>
+                    <h3 class="card-title">Growth Systems</h3>
+                    <p class="card-description">
+                        We design repeatable systems that support your business goals, from client onboarding to
+                        performance tracking.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+        <!-- ================= PROCESS.CLARITYWORKS COMPONENT ================= -->
+        <section id="process" class="process-section">
+            <div class="container">
+                <h2 class="process-heading">Our Process</h2>
+                <p class="subhead">Clarity isn’t a buzzword — it’s a method.</p>
+
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-number">01</div>
+                        <h3 class="step-title">Discovery</h3>
+                        <p class="step-description">We start by understanding your business goals, pain points, and
+                            current workflows.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">02</div>
+                        <h3 class="step-title">Mapping</h3>
+                        <p class="step-description">We document your processes, identify inefficiencies, and align tools
+                            with outcomes.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">03</div>
+                        <h3 class="step-title">Integration</h3>
+                        <p class="step-description">We implement systems, templates, and automations that reduce
+                            friction and boost clarity.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">04</div>
+                        <h3 class="step-title">Optimization</h3>
+                        <p class="step-description">We refine your setup, train your team, and ensure long-term
+                            scalability.</p>
+                    </div>
+                </div>
+
+                <!-- CTA Button (uses global style) -->
+                <div class="process-cta-container">
+                    <a href="#services" class="cta-button" data-ga-label="CTA:ViewServices">View Our Services</a>
+                </div>
+            </div>
+        </section>
+        <section id="portfolio" style="padding: 80px; background-color: #ffffff;">
+            <h2 style="font-size: 32px; color: #333333; text-align: center; margin-bottom: 60px;">
+                Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1: StreamFlow Logistics -->
+                <div class="project-card">
+                    <img src="Images/streamflow-workflow.png" alt="StreamFlow Logistics Workflow Optimization"
+                        class="project-thumb">
+                    <h3 class="project-title">StreamFlow Logistics</h3>
+                    <p class="project-excerpt">
+                        Workflow optimization that reduced order processing time by 60% through automated inventory
+                        tracking, shipping integration, and customer notifications.
+                    </p>
+                    <a href="#" class="project-btn">View Project</a>
+                </div>
+
+                <!-- Project 2: GreenLeaf Wellness -->
+                <div class="project-card">
+                    <img src="Images/greenleaf-integration.png" alt="GreenLeaf Wellness Digital Integration"
+                        class="project-thumb">
+                    <h3 class="project-title">GreenLeaf Wellness</h3>
+                    <p class="project-excerpt">
+                        Integrated CRM, scheduling software, and payment gateway to create a unified client
+                        management system with automated appointment reminders.
+                    </p>
+                    <a href="#" class="project-btn">View Project</a>
+                </div>
+
+                <!-- Project 3: Vantage Point Advisory -->
+                <div class="project-card">
+                    <img src="Images/vantage-growth.png" alt="Vantage Point Advisory Growth System"
+                        class="project-thumb">
+                    <h3 class="project-title">Vantage Point Advisory</h3>
+                    <p class="project-excerpt">
+                        Designed repeatable client onboarding process with automated touchpoints, reducing
+                        onboarding time by 40% and improving client satisfaction scores.
+                    </p>
+                    <a href="#" class="project-btn">View Project</a>
+                </div>
+            </div>
+        </section>
+        <section id="testimonials" style="padding: 80px; background-color: #f9f9f9;">
+            <h2 style="font-size: 32px; color: #333333; text-align: center; margin-bottom: 60px;">
+                Testimonials</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: center;">
+
+                <!-- Testimonial 1 -->
+                <div
+                    style="flex: 1; min-width: 280px; max-width: 360px; padding: 40px 20px; border: 1px solid #e0e0e0; border-radius: 8px; background-color: #ffffff;">
+                    <blockquote
+                        style="font-family: 'Merriweather', serif; font-style: italic; font-size: 18px; color: #333333; line-height: 1.6; margin: 0;">
+                        “ClarityWorks transformed the way we operate. Our workflows are smoother, and our team feels
+                        aligned.”
+                    </blockquote>
+                    <p style="font-weight: 600; font-size: 16px; color: #008080; margin-top: 20px;">Sophia M., Small
+                        Business Owner</p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div
+                    style="flex: 1; min-width: 280px; max-width: 360px; padding: 40px 20px; border: 1px solid #e0e0e0; border-radius: 8px; background-color: #ffffff;">
+                    <blockquote
+                        style="font-family: 'Merriweather', serif; font-style: italic; font-size: 18px; color: #333333; line-height: 1.6; margin: 0;">
+                        “The digital tools they integrated saved us hours every week. We can finally focus on growth.”
+                    </blockquote>
+                    <p style="font-weight: 600; font-size: 16px; color: #008080; margin-top: 20px;">Daniel R.,
+                        Operations Manager</p>
+                </div>
+
+            </div>
+        </section>
+        <section id="contact" style="padding: 80px; background-color: #ffffff;">
+            <h2 style="font-size: 32px; color: #333333; text-align: center; margin-bottom: 40px;">Get
+                in Touch</h2>
+            <p
+                style="font-family: 'Merriweather', serif; font-size: 18px; color: #333333; text-align: center; margin-bottom: 60px;">
+                Ready to simplify your workflows and grow with clarity? Book a consultation today.
+            </p>
+
+            <form style="max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+                <input type="text" placeholder="Your Name"
+                    style="padding: 12px; font-family: 'Satoshi', sans-serif; font-size: 16px; border: 1px solid #ccc; border-radius: 4px;">
+                <input type="email" placeholder="Your Email"
+                    style="padding: 12px; font-family: 'Satoshi', sans-serif; font-size: 16px; border: 1px solid #ccc; border-radius: 4px;">
+                <textarea placeholder="Your Message" rows="5"
+                    style="padding: 12px; font-family: 'Satoshi', sans-serif; font-size: 16px; border: 1px solid #ccc; border-radius: 4px;"></textarea>
+                <button type="submit"
+                    style="padding: 14px; font-weight: 600; font-size: 16px; background-color: #008080; color: #ffffff; border: none; border-radius: 4px; cursor: pointer;">
+                    Send Message
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+        </div>
+
+        <div class="footer-social">
+            <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+                </svg>
+            </a>
+            <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+            </a>
+            <a href="https://twitter.com" aria-label="X (formerly Twitter)" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+                    </path>
+                </svg>
+            </a>
+            <a href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z">
+                    </path>
+                    <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+            </a>
+        </div>
+
+        <p class="footer-copy">© 2025 ClarityWorks Consulting. All rights reserved.</p>
+    </footer>
+
+    <button onclick="scrollToTop()" id="scrollTopBtn" style="display:none; position:fixed; bottom:40px; right:40px; z-index:99; 
+               border:none; outline:none; background-color:#008080; color:#ffffff; 
+               cursor:pointer; padding:14px; border-radius:50%; font-size:18px;">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

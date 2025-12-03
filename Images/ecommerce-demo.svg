@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" role="img" aria-label="E-Commerce demo placeholder">
+  <rect width="100%" height="100%" fill="#f7fafb"/>
+  <g transform="translate(24,24)">
+    <rect x="0" y="0" width="472" height="272" rx="8" fill="#ffffff" stroke="#e6eef0"/>
+    <rect x="12" y="12" width="280" height="160" rx="6" fill="#e9f7f7"/>
+    <rect x="302" y="12" width="152" height="28" rx="6" fill="#00a3a3"/>
+    <rect x="302" y="52" width="152" height="20" rx="6" fill="#eef7f6"/>
+    <rect x="12" y="182" width="96" height="60" rx="6" fill="#fff" stroke="#e6eef0"/>
+    <rect x="116" y="182" width="96" height="60" rx="6" fill="#fff" stroke="#e6eef0"/>
+    <text x="24" y="220" font-family="Satoshi, system-ui, sans-serif" font-size="18" font-weight="700" fill="#102027">E‑Commerce Demo</text>
+    <text x="24" y="244" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#3b4a4a">Boutique store with conversion‑focused layouts</text>
+  </g>
+</svg>

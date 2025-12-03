@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClarityWorks Consulting - Responsive Mockup</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .mockup-container {
+            position: relative;
+            width: 100%;
+            max-width: 1400px;
+            height: 800px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Desktop Monitor */
+        .device-desktop {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 16px;
+            box-shadow:
+                0 20px 60px rgba(0, 0, 0, 0.3),
+                0 0 1px rgba(0, 0, 0, 0.2);
+        }
+
+        .device-desktop .screen {
+            width: 700px;
+            height: 440px;
+            background: white;
+            border-radius: 4px;
+            overflow: hidden;
+            border: 2px solid #2a2a2a;
+        }
+
+        .device-desktop .screen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .device-desktop .stand {
+            width: 200px;
+            height: 4px;
+            background: #2a2a2a;
+            margin: 8px auto 0;
+            border-radius: 2px;
+        }
+
+        /* Tablet */
+        .device-tablet {
+            position: absolute;
+            left: 8%;
+            top: 55%;
+            transform: translateY(-50%) rotate(-5deg);
+            z-index: 2;
+            background: #1a1a1a;
+            border-radius: 16px;
+            padding: 12px;
+            box-shadow:
+                0 15px 40px rgba(0, 0, 0, 0.25),
+                0 0 1px rgba(0, 0, 0, 0.2);
+        }
+
+        .device-tablet .screen {
+            width: 340px;
+            height: 450px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid #2a2a2a;
+        }
+
+        .device-tablet .screen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        /* Mobile Phone */
+        .device-mobile {
+            position: absolute;
+            right: 10%;
+            top: 52%;
+            transform: translateY(-50%) rotate(8deg);
+            z-index: 3;
+            background: #1a1a1a;
+            border-radius: 32px;
+            padding: 12px;
+            box-shadow:
+                0 15px 40px rgba(0, 0, 0, 0.25),
+                0 0 1px rgba(0, 0, 0, 0.2);
+        }
+
+        .device-mobile .screen {
+            width: 200px;
+            height: 430px;
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 2px solid #2a2a2a;
+        }
+
+        .device-mobile .screen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .device-mobile .notch {
+            position: absolute;
+            top: 18px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 22px;
+            background: #1a1a1a;
+            border-radius: 0 0 12px 12px;
+            z-index: 10;
+        }
+
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            color: #666;
+        }
+
+        .footer p {
+            font-size: 0.9rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .mockup-container {
+                height: 600px;
+            }
+
+            .device-desktop .screen {
+                width: 500px;
+                height: 315px;
+            }
+
+            .device-tablet .screen {
+                width: 250px;
+                height: 330px;
+            }
+
+            .device-mobile .screen {
+                width: 150px;
+                height: 320px;
+            }
+
+            .device-tablet {
+                left: 5%;
+            }
+
+            .device-mobile {
+                right: 8%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mockup-container {
+                height: 400px;
+            }
+
+            .device-desktop .screen {
+                width: 350px;
+                height: 220px;
+            }
+
+            .device-tablet .screen {
+                width: 180px;
+                height: 240px;
+            }
+
+            .device-mobile .screen {
+                width: 110px;
+                height: 230px;
+            }
+
+            .header h1 {
+                font-size: 1.8rem;
+            }
+
+            .header p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>ClarityWorks Consulting</h1>
+        <p>Responsive Design Showcase</p>
+    </div>
+
+    <div class="mockup-container">
+        <!-- Tablet Device -->
+        <div class="device-tablet">
+            <div class="screen">
+                <img src="tablet-homepage.png" alt="Tablet View">
+            </div>
+        </div>
+
+        <!-- Desktop Monitor -->
+        <div class="device-desktop">
+            <div class="screen">
+                <img src="desktop-homepage.png" alt="Desktop View">
+            </div>
+            <div class="stand"></div>
+        </div>
+
+        <!-- Mobile Phone -->
+        <div class="device-mobile">
+            <div class="notch"></div>
+            <div class="screen">
+                <img src="mobile-homepage.png" alt="Mobile View">
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Desktop • Tablet • Mobile</p>
+    </div>
+</body>
+
+</html>
